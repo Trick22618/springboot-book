@@ -18,14 +18,14 @@ public class ModelMapperConfig {
 		// Entity -> DTO
 		modelMapper.typeMap(Book.class, BookDTO.class).addMappings(mapper -> {
 			mapper.map(Book::getTitle, BookDTO::setName);
-			mapper.map(Book::getStock, BookDTO::setAmout);
+			mapper.map(Book::getStock, BookDTO::setAmount);
 			mapper.map(Book::getPublished, BookDTO::setPub);
 		});
 		
 		// DTO -> Entity
 		modelMapper.typeMap(BookDTO.class, Book.class).addMappings(mapper -> {
 			mapper.map(BookDTO::getName, Book::setTitle);
-			mapper.map(BookDTO::getAmout, Book::setStock);
+			mapper.map(BookDTO::getAmount, Book::setStock);
 			mapper.map(BookDTO::getPub, Book::setPublished);
 		});
 		

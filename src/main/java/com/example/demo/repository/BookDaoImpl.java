@@ -32,7 +32,7 @@ public class BookDaoImpl  implements BookDao {
 
 	@Override
 	public int deleteById(Integer id) {
-		String sql = "delete from book were id=?";
+		String sql = "delete from book where id=?";
 		int rowcount = jdbcTemplate.update(sql, id);
 		return rowcount;
 	}

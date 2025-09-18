@@ -13,7 +13,7 @@ public class BookDTO {
 	private Integer id;    // 對應 book.id
 	private String name;   // 對應 book.title
 	private Double price;  // 對應 book.price
-	private Integer amout; // 對應 book.stock
+	private Integer amount; // 對應 book.stock
 	private Boolean pub;   // 對應 book.published
 	
 
